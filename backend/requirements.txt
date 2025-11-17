@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+gymnasium[classic-control]
+stable-baselines3[extra]
+torch
+tqdm
+fastapi
+uvicorn
